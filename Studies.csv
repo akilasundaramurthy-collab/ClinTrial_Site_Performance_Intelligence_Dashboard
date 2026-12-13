@@ -1,0 +1,11 @@
+study_id,study_name,therapeutic_area,study_phase,study_start_date,study_status,study_enrollment_target,planned_recruitment_months
+STU-001,Synthetic Oncology Study 01,Oncology,Phase II,2025-10-01,Active,145,12
+STU-002,Synthetic Cardiology Study 02,Cardiology,Phase III,2026-05-01,Active,137,12
+STU-003,Synthetic Neurology Study 03,Neurology,Phase IV,2026-04-01,Active,117,12
+STU-004,Synthetic Immunology Study 04,Immunology,Phase II,2026-02-01,Active,124,12
+STU-005,Synthetic Endocrinology Study 05,Endocrinology,Phase III,2026-02-01,Active,125,12
+STU-006,Synthetic Oncology Study 06,Oncology,Phase IV,2026-06-01,Active,137,12
+STU-007,Synthetic Cardiology Study 07,Cardiology,Phase II,2025-10-01,Active,140,12
+STU-008,Synthetic Neurology Study 08,Neurology,Phase III,2026-04-01,Active,131,12
+STU-009,Synthetic Immunology Study 09,Immunology,Phase IV,2025-12-01,Active,113,12
+STU-010,Synthetic Endocrinology Study 10,Endocrinology,Phase II,2025-10-01,Active,128,12

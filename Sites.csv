@@ -1,0 +1,101 @@
+site_id,study_id,site_name,country,region,therapeutic_area,site_activation_date,site_status,site_enrollment_target,investigator_experience_years
+SITE-001,STU-001,Synthetic Research Site 001,United Kingdom,Europe,Oncology,2026-02-01,Active,13,9
+SITE-002,STU-001,Synthetic Research Site 002,Spain,Europe,Oncology,2026-04-01,Active,18,14
+SITE-003,STU-001,Synthetic Research Site 003,Poland,Europe,Oncology,2026-02-01,Active,16,10
+SITE-004,STU-001,Synthetic Research Site 004,Japan,Asia-Pacific,Oncology,2025-11-01,Active,16,12
+SITE-005,STU-001,Synthetic Research Site 005,United States,North America,Oncology,2026-05-01,Active,15,17
+SITE-006,STU-001,Synthetic Research Site 006,United Kingdom,Europe,Oncology,2025-12-01,Active,16,16
+SITE-007,STU-001,Synthetic Research Site 007,Spain,Europe,Oncology,2025-11-01,Active,13,20
+SITE-008,STU-001,Synthetic Research Site 008,Poland,Europe,Oncology,2026-03-01,Active,9,16
+SITE-009,STU-001,Synthetic Research Site 009,Japan,Asia-Pacific,Oncology,2026-01-01,Active,17,10
+SITE-010,STU-001,Synthetic Research Site 010,United States,North America,Oncology,2026-02-01,Active,12,4
+SITE-011,STU-002,Synthetic Research Site 011,United Kingdom,Europe,Cardiology,2026-08-01,Active,18,5
+SITE-012,STU-002,Synthetic Research Site 012,Spain,Europe,Cardiology,2026-08-01,Active,16,11
+SITE-013,STU-002,Synthetic Research Site 013,Poland,Europe,Cardiology,2026-08-01,Active,12,14
+SITE-014,STU-002,Synthetic Research Site 014,Japan,Asia-Pacific,Cardiology,2026-07-01,Active,18,17
+SITE-015,STU-002,Synthetic Research Site 015,United States,North America,Cardiology,2026-06-01,Active,12,7
+SITE-016,STU-002,Synthetic Research Site 016,United Kingdom,Europe,Cardiology,2026-08-01,Active,11,17
+SITE-017,STU-002,Synthetic Research Site 017,Spain,Europe,Cardiology,2026-08-01,Active,17,7
+SITE-018,STU-002,Synthetic Research Site 018,Poland,Europe,Cardiology,2026-08-01,Active,12,4
+SITE-019,STU-002,Synthetic Research Site 019,Japan,Asia-Pacific,Cardiology,2026-08-01,Active,8,2
+SITE-020,STU-002,Synthetic Research Site 020,United States,North America,Cardiology,2026-08-01,Active,13,14
+SITE-021,STU-003,Synthetic Research Site 021,United Kingdom,Europe,Neurology,2026-08-01,Active,11,14
+SITE-022,STU-003,Synthetic Research Site 022,Spain,Europe,Neurology,2026-08-01,Active,16,12
+SITE-023,STU-003,Synthetic Research Site 023,Poland,Europe,Neurology,2026-08-01,Active,14,14
+SITE-024,STU-003,Synthetic Research Site 024,Japan,Asia-Pacific,Neurology,2026-05-01,Active,13,12
+SITE-025,STU-003,Synthetic Research Site 025,United States,North America,Neurology,2026-08-01,Active,13,2
+SITE-026,STU-003,Synthetic Research Site 026,United Kingdom,Europe,Neurology,2026-08-01,Active,14,6
+SITE-027,STU-003,Synthetic Research Site 027,Spain,Europe,Neurology,2026-08-01,Active,8,18
+SITE-028,STU-003,Synthetic Research Site 028,Poland,Europe,Neurology,2026-08-01,Active,9,3
+SITE-029,STU-003,Synthetic Research Site 029,Japan,Asia-Pacific,Neurology,2026-08-01,Active,10,7
+SITE-030,STU-003,Synthetic Research Site 030,United States,North America,Neurology,2026-05-01,Active,9,12
+SITE-031,STU-004,Synthetic Research Site 031,United Kingdom,Europe,Immunology,2026-03-01,Active,18,3
+SITE-032,STU-004,Synthetic Research Site 032,Spain,Europe,Immunology,2026-07-01,Active,15,10
+SITE-033,STU-004,Synthetic Research Site 033,Poland,Europe,Immunology,2026-08-01,Active,12,11
+SITE-034,STU-004,Synthetic Research Site 034,Japan,Asia-Pacific,Immunology,2026-06-01,Active,12,15
+SITE-035,STU-004,Synthetic Research Site 035,United States,North America,Immunology,2026-04-01,Active,12,9
+SITE-036,STU-004,Synthetic Research Site 036,United Kingdom,Europe,Immunology,2026-07-01,Active,16,13
+SITE-037,STU-004,Synthetic Research Site 037,Spain,Europe,Immunology,2026-08-01,Active,11,3
+SITE-038,STU-004,Synthetic Research Site 038,Poland,Europe,Immunology,2026-05-01,Active,9,20
+SITE-039,STU-004,Synthetic Research Site 039,Japan,Asia-Pacific,Immunology,2026-06-01,Active,11,15
+SITE-040,STU-004,Synthetic Research Site 040,United States,North America,Immunology,2026-08-01,Active,8,20
+SITE-041,STU-005,Synthetic Research Site 041,United Kingdom,Europe,Endocrinology,2026-03-01,Active,10,10
+SITE-042,STU-005,Synthetic Research Site 042,Spain,Europe,Endocrinology,2026-08-01,Active,15,7
+SITE-043,STU-005,Synthetic Research Site 043,Poland,Europe,Endocrinology,2026-06-01,Active,16,5
+SITE-044,STU-005,Synthetic Research Site 044,Japan,Asia-Pacific,Endocrinology,2026-03-01,Active,12,16
+SITE-045,STU-005,Synthetic Research Site 045,United States,North America,Endocrinology,2026-07-01,Active,16,10
+SITE-046,STU-005,Synthetic Research Site 046,United Kingdom,Europe,Endocrinology,2026-03-01,Active,10,13
+SITE-047,STU-005,Synthetic Research Site 047,Spain,Europe,Endocrinology,2026-07-01,Active,8,3
+SITE-048,STU-005,Synthetic Research Site 048,Poland,Europe,Endocrinology,2026-08-01,Active,9,2
+SITE-049,STU-005,Synthetic Research Site 049,Japan,Asia-Pacific,Endocrinology,2026-04-01,Active,12,8
+SITE-050,STU-005,Synthetic Research Site 050,United States,North America,Endocrinology,2026-07-01,Active,17,3
+SITE-051,STU-006,Synthetic Research Site 051,United Kingdom,Europe,Oncology,2026-08-01,Active,16,2
+SITE-052,STU-006,Synthetic Research Site 052,Spain,Europe,Oncology,2026-08-01,Active,9,11
+SITE-053,STU-006,Synthetic Research Site 053,Poland,Europe,Oncology,2026-07-01,Active,11,3
+SITE-054,STU-006,Synthetic Research Site 054,Japan,Asia-Pacific,Oncology,2026-08-01,Active,18,11
+SITE-055,STU-006,Synthetic Research Site 055,United States,North America,Oncology,2026-08-01,Active,18,12
+SITE-056,STU-006,Synthetic Research Site 056,United Kingdom,Europe,Oncology,2026-08-01,Active,14,7
+SITE-057,STU-006,Synthetic Research Site 057,Spain,Europe,Oncology,2026-08-01,Active,12,11
+SITE-058,STU-006,Synthetic Research Site 058,Poland,Europe,Oncology,2026-08-01,Active,11,2
+SITE-059,STU-006,Synthetic Research Site 059,Japan,Asia-Pacific,Oncology,2026-07-01,Active,14,19
+SITE-060,STU-006,Synthetic Research Site 060,United States,North America,Oncology,2026-08-01,Active,14,12
+SITE-061,STU-007,Synthetic Research Site 061,United Kingdom,Europe,Cardiology,2026-01-01,Active,15,4
+SITE-062,STU-007,Synthetic Research Site 062,Spain,Europe,Cardiology,2026-05-01,Active,15,6
+SITE-063,STU-007,Synthetic Research Site 063,Poland,Europe,Cardiology,2025-11-01,Active,9,12
+SITE-064,STU-007,Synthetic Research Site 064,Japan,Asia-Pacific,Cardiology,2026-01-01,Active,11,17
+SITE-065,STU-007,Synthetic Research Site 065,United States,North America,Cardiology,2026-05-01,Active,10,8
+SITE-066,STU-007,Synthetic Research Site 066,United Kingdom,Europe,Cardiology,2026-03-01,Active,15,7
+SITE-067,STU-007,Synthetic Research Site 067,Spain,Europe,Cardiology,2026-05-01,Active,16,6
+SITE-068,STU-007,Synthetic Research Site 068,Poland,Europe,Cardiology,2025-12-01,Active,15,5
+SITE-069,STU-007,Synthetic Research Site 069,Japan,Asia-Pacific,Cardiology,2026-01-01,Active,18,10
+SITE-070,STU-007,Synthetic Research Site 070,United States,North America,Cardiology,2025-12-01,Active,16,18
+SITE-071,STU-008,Synthetic Research Site 071,United Kingdom,Europe,Neurology,2026-07-01,Active,17,14
+SITE-072,STU-008,Synthetic Research Site 072,Spain,Europe,Neurology,2026-08-01,Active,17,3
+SITE-073,STU-008,Synthetic Research Site 073,Poland,Europe,Neurology,2026-07-01,Active,10,6
+SITE-074,STU-008,Synthetic Research Site 074,Japan,Asia-Pacific,Neurology,2026-08-01,Active,17,6
+SITE-075,STU-008,Synthetic Research Site 075,United States,North America,Neurology,2026-05-01,Active,9,17
+SITE-076,STU-008,Synthetic Research Site 076,United Kingdom,Europe,Neurology,2026-08-01,Active,13,5
+SITE-077,STU-008,Synthetic Research Site 077,Spain,Europe,Neurology,2026-08-01,Active,13,18
+SITE-078,STU-008,Synthetic Research Site 078,Poland,Europe,Neurology,2026-06-01,Active,11,7
+SITE-079,STU-008,Synthetic Research Site 079,Japan,Asia-Pacific,Neurology,2026-07-01,Active,8,20
+SITE-080,STU-008,Synthetic Research Site 080,United States,North America,Neurology,2026-08-01,Active,16,4
+SITE-081,STU-009,Synthetic Research Site 081,United Kingdom,Europe,Immunology,2026-07-01,Active,9,15
+SITE-082,STU-009,Synthetic Research Site 082,Spain,Europe,Immunology,2026-03-01,Active,10,5
+SITE-083,STU-009,Synthetic Research Site 083,Poland,Europe,Immunology,2026-01-01,Active,11,15
+SITE-084,STU-009,Synthetic Research Site 084,Japan,Asia-Pacific,Immunology,2026-06-01,Active,9,4
+SITE-085,STU-009,Synthetic Research Site 085,United States,North America,Immunology,2026-04-01,Active,8,19
+SITE-086,STU-009,Synthetic Research Site 086,United Kingdom,Europe,Immunology,2026-07-01,Active,15,7
+SITE-087,STU-009,Synthetic Research Site 087,Spain,Europe,Immunology,2026-04-01,Active,18,14
+SITE-088,STU-009,Synthetic Research Site 088,Poland,Europe,Immunology,2026-04-01,Active,9,7
+SITE-089,STU-009,Synthetic Research Site 089,Japan,Asia-Pacific,Immunology,2026-04-01,Active,11,2
+SITE-090,STU-009,Synthetic Research Site 090,United States,North America,Immunology,2026-02-01,Active,13,14
+SITE-091,STU-010,Synthetic Research Site 091,United Kingdom,Europe,Endocrinology,2026-04-01,Active,15,17
+SITE-092,STU-010,Synthetic Research Site 092,Spain,Europe,Endocrinology,2026-03-01,Active,9,16
+SITE-093,STU-010,Synthetic Research Site 093,Poland,Europe,Endocrinology,2026-03-01,Active,16,4
+SITE-094,STU-010,Synthetic Research Site 094,Japan,Asia-Pacific,Endocrinology,2025-12-01,Active,12,17
+SITE-095,STU-010,Synthetic Research Site 095,United States,North America,Endocrinology,2026-01-01,Active,8,12
+SITE-096,STU-010,Synthetic Research Site 096,United Kingdom,Europe,Endocrinology,2026-05-01,Active,18,18
+SITE-097,STU-010,Synthetic Research Site 097,Spain,Europe,Endocrinology,2026-01-01,Active,9,9
+SITE-098,STU-010,Synthetic Research Site 098,Poland,Europe,Endocrinology,2026-05-01,Active,14,10
+SITE-099,STU-010,Synthetic Research Site 099,Japan,Asia-Pacific,Endocrinology,2026-05-01,Active,9,18
+SITE-100,STU-010,Synthetic Research Site 100,United States,North America,Endocrinology,2026-02-01,Active,18,6
